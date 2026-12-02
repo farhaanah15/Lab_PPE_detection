@@ -1,0 +1,15 @@
+{
+  "items": {
+    "lab_coat":     {"positive": ["Lab Coat"],     "negative": ["No Lab coat"],  "zone": [0.15, 0.90], "infer_missing": false},
+    "mask":         {"positive": ["Mask"],         "negative": ["No Mask"],      "zone": [0.00, 0.40], "infer_missing": false},
+    "goggles":      {"positive": ["Googles"],      "negative": ["No googles"],   "zone": [0.00, 0.35], "infer_missing": false},
+    "head_mask":    {"positive": ["Head Mask"],    "negative": ["No Head Mask"], "zone": [0.00, 0.30], "infer_missing": false},
+    "gloves":       {"positive": ["Gloves"],       "negative": ["No Gloves"],    "zone": [0.25, 1.00], "infer_missing": false},
+    "safety_shoes": {"positive": ["Safety Shoes"], "negative": [],               "zone": [0.80, 1.10], "infer_missing": true}
+  },
+  "behaviors": {
+    "eating":   {"classes": ["Eating"],   "zone": [0.0, 0.8]},
+    "drinking": {"classes": ["Drinking"], "zone": [0.0, 0.8]}
+  },
+  "required": ["lab_coat", "mask", "goggles", "head_mask", "gloves", "safety_shoes"]
+}
